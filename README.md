@@ -1,20 +1,29 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Timer no fuffa
 
-# Run and deploy your AI Studio app
+Timer minimale per dividere la pratica musicale in blocchi brevi, uno per esercizio. Pensato per bambini e ragazzi dai 5 ai 15 anni, ma va bene per chiunque.
 
-This contains everything you need to run your app locally.
+Online: https://timer-no-fuffa.vercel.app
 
-View your app in AI Studio: https://ai.studio/apps/010963b1-2f26-4037-8df6-d704fb1da9d9
+## Come si usa
 
-## Run Locally
+1. In alto scegli cosa vedere durante il blocco: **Essenziale** (un cerchio che respira lento, nessuna cifra), **Cerchio** o **Barra** (il tempo che si svuota).
+2. Scegli la durata con i sassi (1, 2, 3, 5, 10 minuti) e ritoccala con − e + (10 secondi, 30 secondi, 1 minuto).
+3. Premi play. A fine blocco suona un breve motivo e lo schermo diventa color grano. "Ancora" riparte con la stessa durata.
 
-**Prerequisites:**  Node.js
+L'app ricorda l'ultima durata e la vista scelta. Dopo la prima apertura funziona anche senza rete e si può aggiungere alla schermata Home.
 
+## Scelte di progetto
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- Durante il blocco niente animazioni improvvise e niente cifre che cambiano nella vista Essenziale: chi impara un esercizio rende meno quando deve seguire altri stimoli.
+- Il segnale di fine è melodico e diverso da un metronomo, suonato due volte e poi silenzio.
+- Niente punti, premi o serie di giorni: il timer divide il tempo, non lo misura.
+
+## Sviluppo
+
+```sh
+npm install
+npm run dev      # server locale
+npm run build    # versione di produzione in dist/
+```
+
+È una pagina unica (`index.html`) con stile e script inclusi. In `public/` ci sono caratteri (Fredoka, licenza OFL), icone, manifest e service worker.

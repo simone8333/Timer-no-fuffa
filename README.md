@@ -8,7 +8,7 @@ Online: https://timer-no-fuffa.vercel.app
 
 1. In alto scegli cosa vedere durante il blocco: **Essenziale** (un cerchio che respira lento, nessuna cifra), **Cerchio** o **Barra** (il tempo che si svuota).
 2. Scegli la durata con i sassi (1, 2, 3, 5, 10 minuti) e ritoccala con − e + (10 secondi, 30 secondi, 1 minuto).
-3. Premi play. A fine blocco suona un breve motivo e lo schermo diventa color grano. "Ancora" riparte con la stessa durata.
+3. Premi play. A fine blocco suona un breve motivo e lo schermo diventa color grano. "Ripeti" riparte con la stessa durata.
 
 L'app ricorda l'ultima durata e la vista scelta. Dopo la prima apertura funziona anche senza rete e si può aggiungere alla schermata Home.
 

@@ -53,6 +53,9 @@ svg{display:block}svg[hidden]{display:none}
 #app>section>*{inline-size:100%;max-inline-size:var(--w);margin-inline:auto}
 #app[data-phase=set] .set,#app[data-phase=run] .run,#app[data-phase=pause] .run,#app[data-phase=end] .end{display:flex}
 .big{min-block-size:68px;border-radius:22px}
+/* icone dei comandi: stessa griglia da 24, stessa misura, segno alto circa 21 px */
+.big svg{inline-size:36px;block-size:36px;flex:none}
+.big svg.with-word{inline-size:30px;block-size:30px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
 </style>
 </head>
@@ -140,7 +143,7 @@ svg{display:block}svg[hidden]{display:none}
   </div>
 
   <button type="button" class="clay big start" id="start" aria-label="Avvia">
-    <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.9l10.6-6.8a1 1 0 0 0 0-1.7L9.5 4.3A1 1 0 0 0 8 5.2z" fill="currentColor"/></svg>
+    <svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.9l10.6-6.8a1 1 0 0 0 0-1.7L9.5 4.3A1 1 0 0 0 8 5.2z" fill="currentColor"/></svg>
   </button>
 </section>
 
@@ -196,11 +199,11 @@ progress::-moz-progress-bar{display:none;background:none}
   </div>
   <div class="ctrl">
     <button type="button" class="clay big" id="pause" aria-label="Pausa">
-      <svg id="icPause" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1.5" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="1.5" fill="currentColor"/></svg>
-      <svg id="icPlay" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M8 5.2v13.6a1 1 0 0 0 1.5.9l10.6-6.8a1 1 0 0 0 0-1.7L9.5 4.3A1 1 0 0 0 8 5.2z" fill="currentColor"/></svg>
+      <svg id="icPause" width="36" height="36" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1.5" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="1.5" fill="currentColor"/></svg>
+      <svg id="icPlay" width="36" height="36" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M8 5.2v13.6a1 1 0 0 0 1.5.9l10.6-6.8a1 1 0 0 0 0-1.7L9.5 4.3A1 1 0 0 0 8 5.2z" fill="currentColor"/></svg>
     </button>
     <button type="button" class="clay big" id="stop" aria-label="Stop">
-      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="3" fill="currentColor"/></svg>
+      <svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="3" fill="currentColor"/></svg>
     </button>
   </div>
 </section>
@@ -217,11 +220,11 @@ progress::-moz-progress-bar{display:none;background:none}
   <h2 id="endTitle" tabindex="-1">Tempo!</h2>
   <div class="acts">
     <button type="button" class="clay big" id="again">
-      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5a7 7 0 1 1-6.6 4.7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M4 4.5v5h5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      Ancora
+      <svg class="with-word" width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.9 15.7a8 8 0 1 0 1.44-9.36L4 8.7M4 3.6v5.1h5.1" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Ripeti
     </button>
     <button type="button" class="clay big" id="back" aria-label="Stop">
-      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="3" fill="currentColor"/></svg>
+      <svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="3" fill="currentColor"/></svg>
     </button>
   </div>
 </section>

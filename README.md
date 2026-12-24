@@ -14,7 +14,7 @@ L'app ricorda l'ultima durata e la vista scelta. Dopo la prima apertura funziona
 
 ## Scelte di progetto
 
-- Durante il blocco niente animazioni improvvise e niente cifre che cambiano nella vista Essenziale: chi impara un esercizio rende meno quando deve seguire altri stimoli.
+- Durante il blocco niente animazioni improvvise e niente cifre che cambiano nelle viste Essenziale e Cerchio: chi impara un esercizio rende meno quando deve seguire altri stimoli.
 - Il segnale di fine è melodico e diverso da un metronomo, suonato due volte e poi silenzio.
 - Niente punti, premi o serie di giorni: il timer divide il tempo, non lo misura.
 

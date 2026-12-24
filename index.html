@@ -163,7 +163,6 @@ svg{display:block}svg[hidden]{display:none}
 @keyframes breathe{0%,100%{scale:.86;opacity:.12}50%{scale:1;opacity:.24}}
 @keyframes glow{0%,100%{opacity:.1}50%{opacity:.24}}
 #app[data-phase=pause] .breath{opacity:.35}
-.ringW>*{grid-area:1/1}
 progress{appearance:none;-webkit-appearance:none;border:0 solid;color:var(--leaf)}
 progress::-webkit-progress-bar{display:none;background:none}
 progress::-webkit-progress-value{display:none;background:none}
@@ -175,7 +174,7 @@ progress::-moz-progress-bar{display:none;background:none}
   .ring{mask-image:radial-gradient(transparent calc(50% - var(--th)),#000 calc(50% - var(--th) + .5px));border:0}
 }
 @media (forced-colors:active){.ring,.bar{forced-color-adjust:none;--leaf:CanvasText;--track:Canvas}}
-.ringW .num,.barW .num{color:#DCE5DE;font-size:min(17vw,11vh,84px);line-height:1}
+.barW .num{color:#DCE5DE;font-size:min(17vw,11vh,84px);line-height:1}
 .barW{inline-size:100%;gap:26px}
 .bar{--v:1;inline-size:100%;block-size:22px;border-radius:11px;background:linear-gradient(to right,var(--leaf) calc(var(--v) * 100%),var(--track) 0)}
 #app[data-phase=pause] .ringW,#app[data-phase=pause] .barW{opacity:.45}
@@ -189,7 +188,6 @@ progress::-moz-progress-bar{display:none;background:none}
     <div class="calm"><div class="breath" aria-hidden="true"><span class="halo"></span><span class="core"></span></div></div>
     <div class="ringW">
       <progress class="ring" id="ring" max="100" value="100" aria-label="Tempo rimasto"></progress>
-      <span class="num" id="ringTime" aria-hidden="true">2:00</span>
     </div>
     <div class="barW">
       <span class="num" id="barTime" aria-hidden="true">2:00</span>
@@ -222,8 +220,8 @@ progress::-moz-progress-bar{display:none;background:none}
       <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5a7 7 0 1 1-6.6 4.7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M4 4.5v5h5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
       Ancora
     </button>
-    <button type="button" class="clay big" id="back" aria-label="Cambia durata o vista">
-      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="16" cy="7" r="2.3" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="10" cy="17" r="2.3" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>
+    <button type="button" class="clay big" id="back" aria-label="Stop">
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="3" fill="currentColor"/></svg>
     </button>
   </div>
 </section>
@@ -307,7 +305,7 @@ const drawRun = ms => {
   if (sec !== lastSec) {
     lastSec = sec;
     const t = fmt(ms / 1000);
-    $('ringTime').textContent = t; $('barTime').textContent = t;
+    $('barTime').textContent = t;
     const pct = Math.round(frac * 100);
     for (const id of ['ring', 'bar']) { $(id).value = pct; $(id).setAttribute('aria-valuetext', t); }
   }

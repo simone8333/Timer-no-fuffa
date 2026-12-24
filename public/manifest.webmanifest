@@ -1,8 +1,8 @@
 {
   "name": "Timer no fuffa",
   "short_name": "Timer",
-  "description": "Timer minimale per dividere la pratica in blocchi brevi.",
-  "lang": "it",
+  "description": "A minimal timer to split practice into short blocks.",
+  "lang": "en",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

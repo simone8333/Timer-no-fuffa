@@ -1,7 +1,7 @@
 /* Timer no fuffa: cache per l'uso offline.
    Pagina: prima la rete (cosi' gli aggiornamenti arrivano subito), poi la copia salvata.
    Caratteri e icone: prima la copia salvata. */
-const CACHE = 'tnf-v1';
+const CACHE = 'tnf-v2';
 const SHELL = [
   '/',
   '/manifest.webmanifest',

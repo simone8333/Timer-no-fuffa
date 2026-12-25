@@ -1,8 +1,47 @@
-<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#103e3e"><meta name="robots" content="noindex"><title>Nonna, tocca a te!</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon192.png">
+<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#103e3e"><meta name="robots" content="noindex"><meta name="mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" href="/icon192.png"><title>Nonna, tocca a te!</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon192.png">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#103e3e;color:#103e3e;font:16px system-ui,sans-serif;text-align:center}main{max-width:510px;margin:auto;background:#fff7e6;min-height:100svh;padding-bottom:max(12px,env(safe-area-inset-bottom))}button,select,input{font:inherit;color:inherit;touch-action:manipulation}button{border:none;background:none;cursor:pointer;font-weight:650;min-height:44px;padding:0 12px;border-radius:14px}button:active{transform:scale(.97)}button:disabled{opacity:.4}header{background:#103e3e;color:#fff4d9;padding: max(8px,env(safe-area-inset-top)) 14px 9px;display:flex;align-items:center;justify-content:space-between;font:bold 20px Georgia}header button{font:600 14px system-ui;color:#ffd483;border:1px solid #ffffff50}header img{width:37px;vertical-align:middle}#scene{display:block;width:100%;height:clamp(72px,15svh,148px)}article{padding:0 6%}small{font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:750;color:#7e542a}#strip{margin:14px 0;display:flex;align-items:center;justify-content:space-between}.ghost{border:1px solid #103e3e38;font-size:14px}
-#clock{margin:auto;position:relative;width:min(78vw,35svh,320px);aspect-ratio:1;display:grid;grid-template-columns:100%;place-content:center;background:radial-gradient(closest-side,#fffdf6 75%,#faeacc 98%,transparent);border-radius:100%}#clock svg{width:100%;position:absolute;inset:0;transform:rotate(-90deg)}#who{font:bold clamp(24px,4.2svh,38px) Georgia;overflow-wrap:anywhere;max-width:79%;margin:auto}#time{font:bold min(17vw,8.6svh,74px) Arial;letter-spacing:-.055em;line-height:1.16}#status{font-size:12px;text-transform:uppercase;font-weight:bold;letter-spacing:1.5px}#msg{min-height:3.5em;margin:8px auto;display:grid;align-content:center;font:italic 19px/1.26 Georgia;max-width:345px}.primary{background:#103e3e;color:white;display:block;width:100%;min-height:65px;font-size:21px;box-shadow:0 4px #082a28}.primary span{font-size:14px;color:#ffda8b;display:block}footer{display:flex;justify-content:space-between;margin-top:16px}footer button{padding:0 8px;font-size:14px}#who{color:#bc3950}#speed[aria-pressed=true]{background:#bc3950;color:white}select{font-weight:bold;background:#fffdf6;border:1px solid #cdb998;border-radius:12px;padding:8px;min-height:44px}footer{gap:7px}footer button{flex:1;padding:0 3px}#msg{min-height:2.7em}#ring{stroke:#bc3950}#sound{padding:0 9px}#strip{margin:12px 0}#strip label{font-size:15px;font-weight:600}#scene{height:min(16svh,148px)}@media(max-height:700px){#scene{height:10svh}#strip{margin:5px 0}#msg{font-size:16px;margin:4px auto}.primary{min-height:56px}footer{margin-top:11px}}@media(max-height:480px) and (orientation:landscape){#scene{display:none}#clock{float:left;width:39%}#go,footer,#msg{width:58%;margin-left:auto}#time{font-size:40px}#who{font-size:22px}#status{font-size:10px}}</style>
+#clock{margin:auto;position:relative;width:min(78vw,35svh,320px);aspect-ratio:1;display:grid;grid-template-columns:100%;place-content:center;background:radial-gradient(closest-side,#fffdf6 75%,#faeacc 98%,transparent);border-radius:100%}#clock svg{width:100%;position:absolute;inset:0;transform:rotate(-90deg)}#who{font:bold clamp(24px,4.2svh,38px) Georgia;overflow-wrap:anywhere;max-width:79%;margin:auto}#time{font:bold min(17vw,8.6svh,74px) Arial;letter-spacing:-.055em;line-height:1.16}#status{font-size:12px;text-transform:uppercase;font-weight:bold;letter-spacing:1.5px}#msg{min-height:3.5em;margin:8px auto;display:grid;align-content:center;font:italic 19px/1.26 Georgia;max-width:345px}.primary{background:#103e3e;color:white;display:block;width:100%;min-height:65px;font-size:21px;box-shadow:0 4px #082a28}.primary span{font-size:14px;color:#ffda8b;display:block}footer{display:flex;justify-content:space-between;margin-top:16px}footer button{padding:0 8px;font-size:14px}#who{color:#bc3950}#speed[aria-pressed=true]{background:#bc3950;color:white}select{font-weight:bold;background:#fffdf6;border:1px solid #cdb998;border-radius:12px;padding:8px;min-height:44px}footer{gap:7px}footer button{flex:1;padding:0 3px}#msg{min-height:2.7em}#ring{stroke:#bc3950}#sound{padding:0 9px}#strip{margin:12px 0}#strip label{font-size:15px;font-weight:600}#scene{height:min(16svh,148px)}@media(max-height:700px){#scene{height:10svh}#strip{margin:5px 0}#msg{font-size:16px;margin:4px auto}.primary{min-height:56px}footer{margin-top:11px}}@media(max-height:480px) and (orientation:landscape){#scene{display:none}#clock{float:left;width:39%}#go,footer,#msg{width:58%;margin-left:auto}#time{font-size:40px}#who{font-size:22px}#status{font-size:10px}}
+#promo:not([hidden]){display:flex;align-items:center;gap:6px;max-width:96%;margin:0 auto;padding:7px 5px 7px 10px;background:#fffdf6;color:#103e3e;border-radius:14px;box-shadow:0 3px 14px #50230035;text-align:left;font-size:13px;line-height:1.35}
+#promo img{width:37px}#promo div{flex:1}#promo b{display:block;font-size:15px}#dismiss{font-size:23px;width:40px;padding:0}#getApp{background:#103e3e;color:white;font-size:14px}
+#promoSlot{background:#f8ae69;padding-top:8px}#promoSlot:has([hidden]#promo){display:none}
+main:has(#promo:not([hidden])) #scene{height:max(36px,calc(16svh - 78px))}
+@media(display-mode:standalone){#promoSlot{display:none}}
+</style>
 <main><header><div><img src="icon192.png" alt=""> Carcassonne</div><button id="sound">Audio attivo</button></header>
+<div id="promoSlot"><aside id="promo" hidden aria-label="Installazione">
+<img alt="" src="/icon192.png"><div><b>Nonna, tocca a te!</b><span id="hint">Per installare, apri ⋮ in Chrome e scegli Aggiungi a schermata Home.</span></div>
+<button id="getApp" hidden>Installa</button><button id="dismiss" aria-label="Chiudi avviso">×</button></aside></div>
+<script>
+(()=>{
+ const by=id=>document.getElementById(id),bar=by('promo'),btn=by('getApp'),hint=by('hint')
+ const android=/Android/.test(navigator.userAgent)&&/Chrome\//.test(navigator.userAgent)&&!/(; wv|FBAV|Instagram|SamsungBrowser|EdgA)/.test(navigator.userAgent)
+ const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone
+ let dismissed=false,request
+ try{dismissed=!!sessionStorage.promoClosed||!!localStorage.nonnaInstalled}catch{}
+ function close(){bar.hidden=true;dismissed=true;try{sessionStorage.promoClosed='1'}catch{}}
+ function installed(){close();try{localStorage.nonnaInstalled='1'}catch{}}
+ if(standalone())installed()
+ if(android&&!dismissed&&!standalone())bar.hidden=false
+ by('dismiss').onclick=close
+
+ document.addEventListener('click',e=>{if(e.target.closest('#go'))close()})
+ window.addEventListener('appinstalled',installed)
+ window.addEventListener('beforeinstallprompt',e=>{
+   if(!android||standalone())return
+   if(dismissed){try{if(!localStorage.nonnaInstalled||sessionStorage.promoClosed)return;localStorage.removeItem('nonnaInstalled');dismissed=false}catch{return}}
+   e.preventDefault();request=e
+   hint.textContent='Aggiungi il timer alla Home.'
+   bar.hidden=btn.hidden=false
+ })
+ btn.onclick=async()=>{
+   if(!request)return
+   const current=request;request=null;btn.disabled=true
+   try{await current.prompt();const result=await current.userChoice;if(result.outcome==='accepted')installed();else close()}
+   catch{btn.hidden=true;hint.textContent='Apri ⋮ in Chrome e scegli Aggiungi a schermata Home.'}
+ }
+})()
+</script>
 <svg id="scene" viewBox="0 0 450 140" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
 <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f8ae69"/><stop offset="1" stop-color="#ffecab"/></linearGradient>
 <g id="tower"><path fill="#f8d593" d="M-12 0h24v61h-24z"/><path fill="#b46b43" d="M3 0H12V61H3z"/><path fill="#833729" d="M-16 1L0-33 16 1Z"/><path fill="#ce5532" d="M-16 1L0-33 3 1Z"/><path stroke="#473931" stroke-width="4" d="M-4 10v10M6 10v10M-4 32v9"/></g>

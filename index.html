@@ -60,7 +60,7 @@ const $=id=>document.getElementById(id)
 let s={seconds:45,audio:true,turn:0},ctx,lock
 try{Object.assign(s,JSON.parse(localStorage.nonnaTimer))}catch{}
 const save=()=>{try{localStorage.nonnaTimer=JSON.stringify(s)}catch{}}
-const jokes=['Nonna, sveglia! La tessera ha solo quattro lati.','Nonna, il monastero lo stanno già inaugurando.','Nonna, il tuo contadino è andato in pensione.','Nonna, quella strada ormai è un’autostrada.']
+const jokes=['Dai, nonna, che il 28 lavoro!','Nonna, su, che Kylian deve dormire!','Nonna, sveglia! La tessera ha solo quattro lati.','Nonna, il monastero lo stanno già inaugurando.','Nonna, il tuo contadino è andato in pensione.','Nonna, quella strada ormai è un’autostrada.']
 let mode='ready',speed=1,left=s.seconds*1000,start=0,phase=0
 for(const n of Array.from({length:24},(_,i)=>(i+1)*5))$('secs').add(new Option(n+' s',n))
 $('secs').value=s.seconds
@@ -114,6 +114,6 @@ $('pause').onclick=()=>{anchor();mode=mode==='run'?'paused':'run';silence();rend
 $('cut').onclick=()=>{anchor();if(mode==='ready'){$('secs').value=s.seconds-=5}left=Math.max(0,left-5000);render()}
 $('speed').onclick=()=>{anchor();speed=3-speed;render()}
 $('sound').onclick=()=>{unlock();s.audio=!s.audio;if(!s.audio)silence();else alertTurn('',false);render()}
-if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js')
+if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(r=>{if(r.active&&navigator.onLine)return r.update()}).catch(()=>{})
 render();setInterval(()=>{if(mode==='run')tick()},100)
 </script></html>

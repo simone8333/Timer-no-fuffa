@@ -1,9 +1,8 @@
-<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#103e3e"><meta name="robots" content="noindex"><title>Mamma, tocca a te!</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon192.png">
+<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#103e3e"><meta name="robots" content="noindex"><title>Nonna, tocca a te!</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon192.png">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#103e3e;color:#103e3e;font:16px system-ui,sans-serif;text-align:center}main{max-width:510px;margin:auto;background:#fff7e6;min-height:100svh;padding-bottom:max(12px,env(safe-area-inset-bottom))}button,select,input{font:inherit;color:inherit;touch-action:manipulation}button{border:none;background:none;cursor:pointer;font-weight:650;min-height:44px;padding:0 12px;border-radius:14px}button:active{transform:scale(.97)}button:disabled{opacity:.4}header{background:#103e3e;color:#fff4d9;padding: max(8px,env(safe-area-inset-top)) 14px 9px;display:flex;align-items:center;justify-content:space-between;font:bold 20px Georgia}header button{font:600 14px system-ui;color:#ffd483;border:1px solid #ffffff50}header img{width:37px;vertical-align:middle}#scene{display:block;width:100%;height:clamp(72px,15svh,148px)}article{padding:0 6%}small{font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:750;color:#7e542a}#strip{margin:14px 0;display:flex;align-items:center;justify-content:space-between}.ghost{border:1px solid #103e3e38;font-size:14px}
-#clock{margin:auto;position:relative;width:min(78vw,35svh,320px);aspect-ratio:1;display:grid;grid-template-columns:100%;place-content:center;background:radial-gradient(closest-side,#fffdf6 75%,#faeacc 98%,transparent);border-radius:100%}#clock svg{width:100%;position:absolute;inset:0;transform:rotate(-90deg)}#who{font:bold clamp(24px,4.2svh,38px) Georgia;overflow-wrap:anywhere;max-width:79%;margin:auto}#time{font:bold min(17vw,8.6svh,74px) Arial;letter-spacing:-.055em;line-height:1.16}#status{font-size:12px;text-transform:uppercase;font-weight:bold;letter-spacing:1.5px}#msg{min-height:3.5em;margin:8px auto;display:grid;align-content:center;font:italic 19px/1.26 Georgia;max-width:345px}.primary{background:#103e3e;color:white;display:block;width:100%;min-height:65px;font-size:21px;box-shadow:0 4px #082a28}.primary span{font-size:14px;color:#ffda8b;display:block}footer{display:flex;justify-content:space-between;margin-top:16px}footer button{padding:0 8px;font-size:14px}dialog{border:none;border-radius:22px;color:inherit;background:#fff7e6;width:min(94%,440px);padding:20px;max-height:94dvh}dialog::backdrop{background:#052725bb}h2{font: bold 28px Georgia;margin:5px 0 16px}.row,label{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:10px 0}select,input{min-height:43px;background:#fffdf6;border:1px solid #cebea2;border-radius:10px;padding:6px;min-width:0}input[type=checkbox]{width:22px;accent-color:#103e3e}input[type=text]{width:100%}p{line-height:1.45}table{width:100%;margin:16px 0;border-spacing:0;font-size:14px}td{padding:10px 2px;border-bottom:1px solid #dcceb4;overflow-wrap:anywhere;max-width:112px}#install{margin-top:5px;font-size:14px;text-decoration:underline} @media(display-mode:standalone){#install{display:none}}@media(max-height:680px){#scene{height:65px}#strip{margin:6px 0}#msg{font-size:16px;margin:4px auto}footer{margin-top:8px}}@media(max-height:470px){#scene{display:none}#clock{width:200px;float:left}article{padding:0 3%}#go{width:55%;margin-left:auto}}
-</style>
-<main><header><div><img src="icon192.png" alt=""> Tocca a te!</div><button id="options">Impostazioni</button></header>
+#clock{margin:auto;position:relative;width:min(78vw,35svh,320px);aspect-ratio:1;display:grid;grid-template-columns:100%;place-content:center;background:radial-gradient(closest-side,#fffdf6 75%,#faeacc 98%,transparent);border-radius:100%}#clock svg{width:100%;position:absolute;inset:0;transform:rotate(-90deg)}#who{font:bold clamp(24px,4.2svh,38px) Georgia;overflow-wrap:anywhere;max-width:79%;margin:auto}#time{font:bold min(17vw,8.6svh,74px) Arial;letter-spacing:-.055em;line-height:1.16}#status{font-size:12px;text-transform:uppercase;font-weight:bold;letter-spacing:1.5px}#msg{min-height:3.5em;margin:8px auto;display:grid;align-content:center;font:italic 19px/1.26 Georgia;max-width:345px}.primary{background:#103e3e;color:white;display:block;width:100%;min-height:65px;font-size:21px;box-shadow:0 4px #082a28}.primary span{font-size:14px;color:#ffda8b;display:block}footer{display:flex;justify-content:space-between;margin-top:16px}footer button{padding:0 8px;font-size:14px}#who{color:#bc3950}#speed[aria-pressed=true]{background:#bc3950;color:white}select{font-weight:bold;background:#fffdf6;border:1px solid #cdb998;border-radius:12px;padding:8px;min-height:44px}footer{gap:7px}footer button{flex:1;padding:0 3px}#msg{min-height:2.7em}#ring{stroke:#bc3950}#sound{padding:0 9px}#strip{margin:12px 0}#strip label{font-size:15px;font-weight:600}#scene{height:min(16svh,148px)}@media(max-height:700px){#scene{height:10svh}#strip{margin:5px 0}#msg{font-size:16px;margin:4px auto}.primary{min-height:56px}footer{margin-top:11px}}@media(max-height:480px) and (orientation:landscape){#scene{display:none}#clock{float:left;width:39%}#go,footer,#msg{width:58%;margin-left:auto}#time{font-size:40px}#who{font-size:22px}#status{font-size:10px}}</style>
+<main><header><div><img src="icon192.png" alt=""> Carcassonne</div><button id="sound">Audio attivo</button></header>
 <svg id="scene" viewBox="0 0 450 140" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
 <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f8ae69"/><stop offset="1" stop-color="#ffecab"/></linearGradient>
 <g id="tower"><path fill="#f8d593" d="M-12 0h24v61h-24z"/><path fill="#b46b43" d="M3 0H12V61H3z"/><path fill="#833729" d="M-16 1L0-33 16 1Z"/><path fill="#ce5532" d="M-16 1L0-33 3 1Z"/><path stroke="#473931" stroke-width="4" d="M-4 10v10M6 10v10M-4 32v9"/></g>
@@ -15,85 +14,67 @@
 <use href="#tree" x="93" y="100"/><use href="#tree" x="107" y="108"/><use href="#tree" x="352" y="102"/><use href="#tree" x="369" y="96"/><path fill="#103e3e" d="M0 75Q86 111 195 130L0 140M450 76Q393 119 287 136L450 140"/>
 <path stroke="#66402b" stroke-width="2" fill="none" d="M94 30q5-2 9 4q4-6 10-5m6-10q4-1 7 3q4-5 8-4m198 21q5-2 9 4q4-6 10-5"/>
 <path fill="#fff7e6" d="M0 122Q225 144 450 122V140H0Z"/></svg>
-<article><div id="strip"><small id="round"></small><button class="ghost" id="sound"></button></div>
-<div id="clock"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="94" fill="none" stroke="#ebdbbd" stroke-width="8"/><circle id="ring" cx="100" cy="100" r="94" fill="none" stroke-width="8" stroke-linecap="round" pathLength="100" stroke-dasharray="100"/><circle cx="100" cy="100" r="85" fill="none" stroke="#b48b55" pathLength="120" stroke-dasharray=".35 1.65" stroke-width="2"/></svg><div id="who"></div><div id="time"></div><div id="status"></div></div>
-<div id="msg" aria-live="polite"></div><button class="primary" id="go"></button><footer><button id="undo">↶ Annulla</button><button class="ghost" id="pause">Pausa</button><button id="stats">Riepilogo</button></footer>
-<button id="install">Installa sul telefono</button></article></main>
-<dialog id="pop"></dialog>
+<article><div id="strip"><label>Durata <select id="secs" aria-label="Durata del turno"></select></label><small>Timer del turno</small></div><div id="clock"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="94" fill="none" stroke="#ebdbbd" stroke-width="8"/><circle id="ring" cx="100" cy="100" r="94" fill="none" stroke-width="8" stroke-linecap="round" pathLength="100" stroke-dasharray="100"/><circle cx="100" cy="100" r="85" fill="none" stroke="#b48b55" pathLength="120" stroke-dasharray=".35 1.65" stroke-width="2"/></svg><div id="who">Nonna</div><div id="time"></div><div id="status"></div></div>
+<div id="msg" aria-live="polite"></div><button class="primary" id="go"></button><footer><button class="ghost" id="cut">−5 s</button><button class="ghost" id="speed">Accelera ×2</button><button class="ghost" id="pause">Pausa</button></footer></article></main>
 <script>
-const $=id=>document.getElementById(id),pop=$('pop'),colors=['#bc3950','#1666a6','#208257','#b37300','#643f88','#403933']
-let s={names:['Mamma','Simone'],limit:45,mom:0,log:[],mode:'ready',spent:0,audio:true,voice:true,phase:0},ctx,lock,promptEvent,last=0
-try{Object.assign(s,JSON.parse(localStorage.torri))}catch{}
-const save=()=>{try{localStorage.torri=JSON.stringify(s)}catch{}}
-const now=()=>Date.now(),elapsed=()=>s.spent+(s.mode==='run'?Math.max(0,now()-s.start):0)
-const jokes=['Mamma, sveglia! La tessera ha solo quattro lati.','Mamma, il monastero lo stanno già inaugurando.','Mamma, il tuo contadino è andato in pensione.','Mamma, quella strada ormai è un’autostrada.']
+const $=id=>document.getElementById(id)
+let s={seconds:45,audio:true,turn:0},ctx,lock
+try{Object.assign(s,JSON.parse(localStorage.nonnaTimer))}catch{}
+const save=()=>{try{localStorage.nonnaTimer=JSON.stringify(s)}catch{}}
+const jokes=['Nonna, sveglia! La tessera ha solo quattro lati.','Nonna, il monastero lo stanno già inaugurando.','Nonna, il tuo contadino è andato in pensione.','Nonna, quella strada ormai è un’autostrada.']
+let mode='ready',speed=1,left=s.seconds*1000,start=0,phase=0
+for(const n of Array.from({length:24},(_,i)=>(i+1)*5))$('secs').add(new Option(n+' s',n))
+$('secs').value=s.seconds
 function unlock(){try{ctx??=new AudioContext();ctx.resume()}catch{}}
 function silence(){window.speechSynthesis?.cancel();navigator.vibrate?.(0)}
 function alertTurn(text,end){
  if(!s.audio)return
  navigator.vibrate?.(end?[180,90,180]:80)
  if(ctx){const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=end?690:490;g.gain.value=.18;g.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+.55);o.connect(g).connect(ctx.destination);o.start();o.stop(ctx.currentTime+.56)}
- if(text&&s.voice&&window.speechSynthesis){let u=new SpeechSynthesisUtterance(text);u.lang='it-IT';speechSynthesis.cancel();speechSynthesis.speak(u)}
+ if(text&&window.speechSynthesis){let u=new SpeechSynthesisUtterance(text);u.lang='it-IT';speechSynthesis.cancel();speechSynthesis.speak(u)}
 }
-async function wake(){try{if(s.mode!=='run'){await lock?.release();return}if(!lock||lock.released)lock=await navigator.wakeLock.request('screen')}catch{}}
+async function wake(){try{if(mode!=='run'){await lock?.release();return}if(!lock||lock.released)lock=await navigator.wakeLock.request('screen')}catch{}}
 document.onvisibilitychange=()=>{if(!document.hidden){wake();tick()}}
+function remaining(){return left-(mode==='run'?(Date.now()-start)*speed:0)}
+function anchor(){const t=Date.now();if(mode==='run')left-=(t-start)*speed;start=t}
 function tick(){
- const n=s.log.length,i=n%s.names.length,m=i===s.mom,rest=s.limit-elapsed()/1000,late=rest<=0,phase=rest<=-15?3:late?2:rest<=10?1:0
- let line=phase===3?(m?'Mamma, posa quella tessera!':'Il tavolo aspetta…'):late?(m?jokes[Math.floor(n/s.names.length)%jokes.length]:'Tempo scaduto!'):phase===1?'Ultimi dieci secondi!':m?'Mamma, tocca a te!':'Pesca e piazza la tessera.'
- if(s.mode==='run'&&phase>s.phase){s.phase=phase;save();if(phase!==3||m)alertTurn(phase>1?line:'',late)}
- if(s.mode==='paused')line='Tempo fermo. Riprendi quando vuoi.'
- if($('msg').textContent!==line)$('msg').textContent=line
- let a=Math.ceil(Math.abs(rest));if(late)a=Math.floor(-rest)
- $('time').textContent=(late?'+':'')+String(Math.floor(a/60)).padStart(2,'0')+':'+String(a%60).padStart(2,'0')
+ const ms=remaining(),late=ms<=0,run=mode==='run',ready=mode==='ready'
+ const step=ms<=-15000?3:late?2:ms<=10000&&s.seconds>10?1:0
+ const line=step===3?'Nonna, posa quella tessera!':late?jokes[s.turn%jokes.length]:step?'Ultimi dieci secondi!':'Dove la mettiamo questa tessera?'
+ if(run&&step>phase){phase=step;alertTurn(step===1?'':line,late)}
+ const msg=ready?'Nonna, tocca a te!':run?line:'Tempo fermo.'
+ if($('msg').textContent!==msg)$('msg').textContent=msg
+ const n=late?Math.floor(-ms/1000):Math.ceil(ms/1000)
+ $('time').textContent=(late?'+':'')+String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0')
  $('time').style.color=late?'#b82e22':''
- $('ring').style.stroke=late?'#b82e22':phase?'#d67c12':colors[i]
- $('ring').style.strokeDashoffset=late?0:100*(1-rest/s.limit)
- $('status').textContent=s.mode==='paused'?'In pausa':late?'Fuori tempo':s.mode==='ready'?'Per turno':'Rimanenti'
+ $('ring').style.stroke=late?'#b82e22':step?'#c06a10':''
+ $('ring').style.strokeDashoffset=late?0:100*(1-ms/(s.seconds*1000))
+ $('status').textContent=mode==='paused'?'In pausa':late?'Fuori tempo':speed===2?'Velocità ×2':ready?'Per turno':'Rimanenti'
+ $('cut').disabled=late||(ready&&s.seconds<=5)
+ $('speed').disabled=late
 }
 function render(){
- let n=s.log.length,i=n%s.names.length,run=s.mode==='run'
- $('who').textContent=s.names[i];$('who').style.color=colors[i]
- $('who').style.fontSize=s.names[i].length>7?'min(5vw,2.7svh,21px)':''
- $('round').textContent='Turno '+(n+1)+' · '+s.limit+' s'
+ const ready=mode==='ready'
+ $('secs').disabled=!ready
+ $('go').textContent=ready?'Avvia il turno':'Fine turno'
+ $('pause').disabled=ready
+ $('pause').textContent=mode==='paused'?'Riprendi':'Pausa'
+ $('speed').textContent=speed===1?'Accelera ×2':'Normale ×1'
+ $('speed').setAttribute('aria-pressed',String(speed===2))
  $('sound').textContent=s.audio?'Audio attivo':'Audio spento'
- $('go').textContent=run?'Passa il turno →':s.mode==='ready'?'Inizia partita':'Riprendi'
- let sub=document.createElement('span');sub.textContent=run?'Poi tocca a '+s.names[(i+1)%s.names.length]:'Carcassonne · '+s.names.length+' giocatori';$('go').append(sub)
- $('undo').disabled=!n;$('pause').disabled=!run;$('pause').textContent='Pausa'
  save();tick();wake()
 }
-function pause(){if(s.mode==='run'){s.spent=elapsed();s.mode='paused';silence();render()}}
+$('secs').onchange=()=>{s.seconds=+$('secs').value;left=s.seconds*1000;render()}
 $('go').onclick=()=>{
- if(now()-last<450)return
- last=now();unlock();silence()
- if(s.mode==='run'){s.log.push(elapsed());s.spent=0;s.phase=0}
- s.mode='run';s.start=now();render()
+ silence()
+ if(mode==='ready'){unlock();start=Date.now();mode='run'}
+ else{if(phase>=2)s.turn++;mode='ready';left=s.seconds*1000;speed=1;phase=0}
+ render()
 }
-$('pause').onclick=pause
-$('undo').onclick=()=>{if(s.log.length){silence();s.spent=s.log.pop();s.mode='paused';s.phase=0;render()}}
+$('pause').onclick=()=>{anchor();mode=mode==='run'?'paused':'run';silence();render()}
+$('cut').onclick=()=>{anchor();if(mode==='ready'){$('secs').value=s.seconds-=5}left=Math.max(0,left-5000);render()}
+$('speed').onclick=()=>{anchor();speed=3-speed;render()}
 $('sound').onclick=()=>{unlock();s.audio=!s.audio;if(!s.audio)silence();else alertTurn('',false);render()}
-function modal(title,html){pause();pop.innerHTML='<h2>'+title+'</h2>'+html+'<button id="closePop">Chiudi</button>';$('closePop').onclick=()=>{silence();pop.close()};if(!pop.open)pop.showModal()}
-function reset(){s.log=[];s.phase=s.spent=0;s.mode='ready';silence();pop.close();render()}
-$('stats').onclick=()=>{
- modal('Tempi al tavolo','<table><thead><tr><th>Nome</th><th>Turni</th><th>Media</th><th>Scaduti</th></tr></thead><tbody id="rows"></tbody></table><p>Solo turni conclusi. Le pause sono escluse.</p><button class="primary" id="reset">Nuova partita</button>')
- s.names.forEach((name,i)=>{const a=s.log.filter((_,k)=>k%s.names.length===i),r=$('rows').insertRow();for(let x of [name,a.length,a.length?(a.reduce((x,y)=>x+y)/1000/a.length).toFixed(1).replace('.',',')+' s':'·',a.filter(t=>t>=s.limit*1000).length])r.insertCell().textContent=x})
- $('reset').onclick=()=>{if(confirm('Azzerare i tempi e ricominciare?'))reset()}
-}
-const opts=arr=>arr.map(x=>'<option>'+x+'</option>').join('')
-$('options').onclick=()=>{
- modal('Impostazioni','<label>Secondi per turno<select id="secs">'+opts([15,20,30,45,60,90,120])+'</select></label><label>Giocatori<select id="count">'+opts([2,3,4,5,6])+'</select></label><div id="players"></div><label>Battute per<select id="mom"></select></label><label>Avvisi vocali in italiano<input type="checkbox" id="voice"></label><button class="ghost" id="demo">Prova la sveglia</button><p>La prima persona inizia. Cambiare tempo o giocatori azzera i turni.</p><button class="primary" id="apply">Salva</button>')
- $('secs').value=s.limit;$('count').value=s.names.length;$('voice').checked=s.voice
- let names=s.names.slice(),mom=s.mom
- function targets(){$('mom').innerHTML='<option value="-1">Nessuno</option>';for(let i=0;i<+$('count').value;i++)$('mom').add(new Option(names[i]||'Giocatore '+(i+1),i));$('mom').value=mom}
- function fields(){$('players').replaceChildren();for(let i=0;i<+$('count').value;i++){let l=document.createElement('label'),input=document.createElement('input');l.textContent=i+1+'.';l.style.color=colors[i];input.type='text';input.maxLength=14;input.value=names[i]??('Giocatore '+(i+1));names[i]=input.value;input.oninput=()=>{names[i]=input.value;targets()};l.append(input);$('players').append(l)}if(mom>=+$('count').value)mom=-1;targets()}
- fields();$('count').onchange=fields;$('mom').onchange=()=>mom=+$('mom').value
- $('demo').onclick=()=>{unlock();let {audio,voice}=s;s.audio=true;s.voice=$('voice').checked;alertTurn(mom===-1?'Tempo scaduto!':jokes[0],true);Object.assign(s,{audio,voice})}
- $('apply').onclick=()=>{let list=names.slice(0,+$('count').value).map((x,i)=>x.trim()||'Giocatore '+(i+1)),limit=+$('secs').value,change=limit!==s.limit||JSON.stringify(list)!==JSON.stringify(s.names)
- if(change&&s.mode!=='ready'&&!confirm('Azzerare la partita per applicare le modifiche?'))return
- Object.assign(s,{names:list,limit,mom,voice:$('voice').checked});silence();pop.close();change?reset():render()}
-}
-window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();promptEvent=e})
-window.addEventListener('appinstalled',()=>$('install').hidden=true)
-$('install').onclick=async()=>{pause();if(promptEvent){let e=promptEvent;promptEvent=null;await e.prompt()}else modal('Installa sul telefono','<p>Apri il link in Chrome. Tocca ⋮, poi <b>Aggiungi a schermata Home</b> e conferma con <b>Installa</b>.</p><p>Su iPhone usa Safari, Condividi e Aggiungi alla schermata Home.</p>')}
 if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js')
-render();setInterval(()=>{if(s.mode==='run')tick()},100)
+render();setInterval(()=>{if(mode==='run')tick()},100)
 </script></html>
